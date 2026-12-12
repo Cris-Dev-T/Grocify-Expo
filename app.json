@@ -25,6 +25,12 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
+      [
+        "expo-router",
+        {
+          "apiRoutes": true
+        }
+      ],
       "expo-router",
       "@clerk/expo",
       "@clerk/expo-native-components",
@@ -38,7 +44,17 @@
       ],
       "@clerk/expo",
       "expo-secure-store",
-      "@clerk/expo-native-components"
+      "@clerk/expo-native-components",
+      "expo-web-browser",
+      [
+        "@sentry/react-native/expo",
+        {
+          "url": "https://sentry.io/",
+          "project": "grocifyapp",
+          "organization": "none-y9l"
+        }
+      ],
+      "@react-native-vector-icons/fontawesome6"
     ],
     "experiments": {
       "typedRoutes": true,

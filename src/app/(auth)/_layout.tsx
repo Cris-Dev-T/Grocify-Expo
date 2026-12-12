@@ -10,7 +10,9 @@ const AuthRoutesLayout = () => {
         return <Redirect href={"/"} />
     }
     return (
-        <Stack />
+        <Stack screenOptions={{
+            headerShown: false
+        }} />
     );
 }
 

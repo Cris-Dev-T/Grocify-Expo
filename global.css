@@ -1,3 +1,72 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+@layer base {
+  :root {
+    /* Base limpia y neutra con toque frío */
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    /* Naranja vibrante para botones de acción y compra (CTA) */
+    --primary: 24 95% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Azul suave para etiquetas, badges y elementos secundarios */
+    --secondary: 214 32% 91%;
+    --secondary-foreground: 222 47% 20%;
+    --muted: 210 40% 94%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 214 95% 93%;
+
+    /* Alertas y estados funcionales */
+    --destructive: 8 100% 97%;
+    --destructive-foreground: 6 74% 54%;
+    --border: 214 32% 86%;
+    --input: 214 32% 86%;
+    --ring: 24 95% 53%;
+    --success: 146 80% 40%;
+    --priority-low: 142 73% 90%;
+    --priority-low-foreground: 146 68% 33%;
+    --priority-medium: 45 100% 90%;
+    --priority-medium-foreground: 35 91% 31%;
+    --priority-high: 10 100% 92%;
+    --priority-high-foreground: 6 71% 48%;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      /* Azul marino muy oscuro para modo noche elegante */
+      --background: 222 47% 8%;
+      --foreground: 210 40% 96%;
+      --card: 222 47% 11%;
+      --card-foreground: 210 40% 96%;
+
+      /* Naranja brillante que resalta en oscuro */
+      --primary: 24 95% 58%;
+      --primary-foreground: 222 47% 11%;
+
+      --secondary: 217 33% 18%;
+      --secondary-foreground: 210 40% 90%;
+      --muted: 217 33% 15%;
+      --muted-foreground: 215 20% 65%;
+      --accent: 217 33% 22%;
+
+      --destructive: 8 55% 16%;
+      --destructive-foreground: 7 85% 76%;
+      --border: 217 33% 22%;
+      --input: 217 33% 22%;
+      --ring: 24 95% 58%;
+      --success: 146 70% 52%;
+      --priority-low: 147 36% 22%;
+      --priority-low-foreground: 137 56% 78%;
+      --priority-medium: 39 39% 23%;
+      --priority-medium-foreground: 45 88% 79%;
+      --priority-high: 8 35% 24%;
+      --priority-high-foreground: 8 86% 82%;
+    }
+  }
+}

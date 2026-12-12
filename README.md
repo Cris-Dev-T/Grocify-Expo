@@ -1,56 +1,51 @@
-# Welcome to your Expo app 👋
+🛒 Grocify App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicación móvil full-stack construida con Expo (React Native) para gestionar listas de compras, controlar precios unitarios, calcular gastos acumulados y sincronizar datos en la nube.
 
-## Get started
+🛠️ Stack Tecnológico
 
-1. Install dependencies
+• Móvil & UI: Expo (React Native), Expo Router, TypeScript, NativeWind.
+• Estado & Auth: Zustand, Clerk (Autenticación).
+• Backend & DB: Expo API Routes, Drizzle ORM, PostgreSQL (Neon).
+• Monitoreo: Sentry.
 
-   ```bash
-   npm install
-   ```
+⚠️ Requisito previo: Development Build
 
-2. Start the app
+Debido a la integración nativa de Clerk y Sentry, este proyecto no funciona en Expo Go. Para ejecutarlo correctamente debes generar una aplicación de desarrollo (Development Build):
+bash
+npx expo prebuild
+# Y luego compilar en tu dispositivo o emulador:
+pnpm android
+# o
+pnpm ios
 
-   ```bash
-   npx expo start
-   ```
+# Opción B: Compilar en la nube con EAS Build (sin instalar Android Studio / Xcode)
+pnpm dlx eas-cli login
+pnpm dlx eas-cli build --profile development --platform android
 
-In the output, you'll find options to open the app in a
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+🚀 Instalación y Uso
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+1. Instala las dependencias con pnpm:bash
+pnpm install
 
-## Get a fresh project
+2. Configura tus variables de entorno:
+Copia .env.example a .env y completa tus credenciales (DATABASE_URL, EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY, SENTRY_AUTH_TOKEN).
 
-When you're ready, run:
+3. Sincroniza la base de datos en Neon:bash
+pnpm drizzle-kit push
 
-```bash
-npm run reset-project
-```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+4. Inicia el servidor de desarrollo:bash
+pnpm start --dev-client
 
-### Other setup steps
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+💡 Origen y Mejoras Propias
 
-## Learn more
+Basado en la arquitectura inicial de Grocify App (freeCodeCamp), ampliado con funcionalidades propias de extremo a extremo:
 
-To learn more about developing your project with Expo, look at the following resources:
+• Control de precios Full-Stack: Nuevo campo price desde el esquema de Drizzle y API Routes hasta el store de Zustand.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+• Edición en línea y totales: Edición rápida de precios al tocar la tarjeta, subtotales (precio × cantidad) y cálculo automático del total comprado.
 
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+• Rediseño visual: Paleta personalizada de alto contraste (azul pizarra y naranja) adaptada a modo claro y oscuro.

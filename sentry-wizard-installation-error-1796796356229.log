@@ -1,0 +1,45 @@
+✓ Lockfile passes supply-chain policies (verified 1h ago)
+Progress: resolved 0, reused 2, downloaded 0, added 0
+Progress: resolved 0, reused 7, downloaded 0, added 0
+Progress: resolved 0, reused 37, downloaded 1, added 0
+Downloading @sentry/cli-win32-x64@2.58.6: 0.00 B/5.69 MB
+Downloading @sentry/cli-win32-x64@3.8.2: 0.00 B/6.12 MB
+Progress: resolved 0, reused 51, downloaded 3, added 0
+Progress: resolved 0, reused 54, downloaded 5, added 0
+Progress: resolved 0, reused 55, downloaded 7, added 0
+Progress: resolved 0, reused 57, downloaded 8, added 0
+Progress: resolved 0, reused 78, downloaded 8, added 0
+Progress: resolved 0, reused 96, downloaded 8, added 0
+Progress: resolved 0, reused 226, downloaded 8, added 0
+Progress: resolved 0, reused 228, downloaded 8, added 0
+Progress: resolved 0, reused 235, downloaded 8, added 0
+Progress: resolved 0, reused 239, downloaded 8, added 0
+Progress: resolved 0, reused 243, downloaded 8, added 0
+Progress: resolved 0, reused 249, downloaded 8, added 0
+[WARN] 6 deprecated subdependencies found: @esbuild-kit/core-utils@3.3.2, @esbuild-kit/esm-loader@2.6.5, @sentry/cli@2.58.6, @sentry/cli@3.8.2, crypto-js@4.2.0, glob@13.0.7
+Progress: resolved 0, reused 256, downloaded 8, added 0
+Progress: resolved 0, reused 257, downloaded 8, added 0
+Progress: resolved 1, reused 287, downloaded 8, added 0
+Progress: resolved 14, reused 287, downloaded 8, added 12
+Progress: resolved 17, reused 287, downloaded 8, added 14
+Progress: resolved 31, reused 287, downloaded 9, added 17
+Progress: resolved 31, reused 287, downloaded 22, added 21
+Progress: resolved 31, reused 287, downloaded 22, added 22
+Progress: resolved 31, reused 287, downloaded 22, added 24
+Progress: resolved 31, reused 287, downloaded 22, added 27
+Progress: resolved 31, reused 287, downloaded 22, added 30
+Packages: +31
++++++++++++++++++++++++++++++++
+Progress: resolved 31, reused 287, downloaded 22, added 31, done
+
+dependencies:
++ @sentry/react-native 8.38.0
+
+
+Error: ERR_PNPM_IGNORED_BUILDS
+
+  × adding a new package
+  ╰─▶ Ignored build scripts: @sentry/cli@2.58.6, @sentry/cli@3.8.2
+  help: Run "pnpm approve-builds" to pick which dependencies should be allowed
+        to run scripts.
+
