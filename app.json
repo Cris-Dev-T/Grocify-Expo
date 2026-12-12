@@ -28,7 +28,8 @@
       [
         "expo-router",
         {
-          "apiRoutes": true
+          "apiRoutes": true,
+          "origin": "https://grocify-app-2026.expo.app"
         }
       ],
       "expo-router",
