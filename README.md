@@ -40,6 +40,12 @@ pnpm drizzle-kit push
 pnpm start --dev-client
 
 
+| Listado | Agregar | Creacion | Agregado exitoso |
+| :---: | :---: | :---: | :---: |
+| <img src="./assets/images/1-Grocify.jpg" width="200"> | <img src="./assets/images/2-Grocify.jpg" width="200"> | <img src="./assets/images/3-Grocify.jpg" width="200"> | <img src="./assets/images/4-Grocify.jpg" width="200"> |
+
+
+
 💡 Origen y Mejoras Propias
 
 Basado en la arquitectura inicial de Grocify App (freeCodeCamp), ampliado con funcionalidades propias de extremo a extremo:
@@ -49,3 +55,4 @@ Basado en la arquitectura inicial de Grocify App (freeCodeCamp), ampliado con fu
 • Edición en línea y totales: Edición rápida de precios al tocar la tarjeta, subtotales (precio × cantidad) y cálculo automático del total comprado.
 
 • Rediseño visual: Paleta personalizada de alto contraste (azul pizarra y naranja) adaptada a modo claro y oscuro.
+
